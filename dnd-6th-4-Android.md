@@ -18,10 +18,13 @@
 ## 아키텍쳐
 디자인 패턴 : MVVM
 
-![MVVM2](https://user-images.githubusercontent.com/68258365/149420504-fc06d774-3f13-46d9-93ab-661461b624e8.png){: width="100" height="100"}
-![MVVM3](https://user-images.githubusercontent.com/68258365/149420545-87837efb-5811-4276-9a77-78721a075632.png){: width="100" height="100"}
 
+<img src = "https://user-images.githubusercontent.com/68258365/149420504-fc06d774-3f13-46d9-93ab-661461b624e8.png" width="50%" height="40%">
 
+<img src = "https://user-images.githubusercontent.com/68258365/149420545-87837efb-5811-4276-9a77-78721a075632.png" width="30%" height="30%">
+ 
+ 
+ 
 **패키지 구조** : Data, Presentation, DI, Domain, Util
 
 **data**      
@@ -31,7 +34,7 @@
         └ retrofit      
     └ model       
 
-**Presentation**
+**Presentation**       
     └ (class name)        
         └ view        
         └ viewmodel         
