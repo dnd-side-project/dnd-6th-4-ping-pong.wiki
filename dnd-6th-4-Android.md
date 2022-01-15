@@ -12,7 +12,11 @@
   * Android Studio Arctic Fox | 2020.3.1 Patch 4
   * Gradle 7.2.0
   * Kotlin 1.6.0
-  * MVVM LiveData DataBinding
+  * Room Database
+  * Koin
+  * Coroutine
+  * REST API - Retrofit2
+  * LiveData + DataBinding
   * ... 상의중 ...
 
 ## 아키텍쳐
