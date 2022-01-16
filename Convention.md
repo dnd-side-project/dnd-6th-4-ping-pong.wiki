@@ -41,7 +41,6 @@
 2. 어떤 부분을 수정했는지 표시하기 위해서 태그 뒤에 괄호로 커밋한 기능명을 작성한다.
 3. 설명은 대문자, 동사원형으로 작성 시작한다. Tag : Feat, Fix, Design, Rename, Remove, Comment, !HOTFIX
 
-<br>
 ex) Feat(Review): Add no review screen
 
 ### Body
