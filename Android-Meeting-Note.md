@@ -10,7 +10,7 @@
 ### 2022/01/11 (화)
 |                           내용                           |                             비고                             | 담당자 | 완료 여부 |
 | :-------------------------------------------------------: | :----------------------------------------------------------: | :----: | :-------: |
-|           깃허브 레포지토리 및 프로젝트 생성                 |  https://github.com/dnd-side-project/dnd-6th-4-lms-service  |  ALL   |     ✅     |
+|           깃허브 레포지토리 / 프로젝트 생성                 |  https://github.com/dnd-side-project/dnd-6th-4-lms-service  |  ALL   |     ✅     |
 |                   Git Convention 상의 후 수립              |https://github.com/dnd-side-project/dnd-6th-4-lms-service/wiki/Convention| ALL |  ✅   |
 |           개발 패턴 및 프레임워크 버전 통합                 |       MVVM / Android Studio Arctic Fox 2020.3.1 Patch 4       |  ALL   |     ✅     |
 |                 Github WIKI에 Git Convention 작성         |                                                               |  승호 |     ✅     |
