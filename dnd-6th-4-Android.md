@@ -17,6 +17,7 @@
   * Coroutine
   * REST API - Retrofit2
   * LiveData + DataBinding
+  * Local DB - Room
   * ... 상의중 ...
 
 ## 아키텍쳐
