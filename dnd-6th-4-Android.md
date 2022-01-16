@@ -72,7 +72,7 @@ Github
 - Branch 전략         
 └ master : 제품으로 출시될 수 있는 브랜치         
 └ develop : 다음 출시 버전을 개발하는 브랜치         
-└ feature : 기능을 개발하는 브랜치 (네이밍 : feature-기능명 ex. feature-login), 해당 기능 구현시 브랜치삭제    
+└ feature : 기능을 개발하는 브랜치 (네이밍 : feature-{issue num}-{feature name} ex. feature-17-login), 해당 기능 구현시 브랜치삭제    
      
 **[Issues 생성 및 관리]**         
 - 네이밍 : 구현 및 수정 기능을 한글로 작성         
