@@ -65,7 +65,7 @@ Format : '유형(Type): #이슈 번호'
 
 1. master : 제품으로 출시될 수 있는 브랜치 <br>
 2. develop : 다음 출시 버전을 개발하는 브랜치 <br>
-3. feature : 기능을 개발하는 브랜치 (네이밍 : feature/기능명 ex. feature/login), 해당 기능 구현시 상의 후 브랜치 제거 <br>
+3. feature : 기능을 개발하는 브랜치 (네이밍 : feature/{issue num}-{feature name} ex. feature/17-login), 해당 기능 구현시 상의 후 브랜치 제거 <br>
 
 ### Git-flow 채택
 
