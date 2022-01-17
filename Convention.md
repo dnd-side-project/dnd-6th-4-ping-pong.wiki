@@ -28,8 +28,8 @@
 |List Item|item_|
 |Normal View|view_|
 |Package|Under case|
-|Color, String|Under bar(_) 기법|
-|Class, Variable, Method|Camel 기법|
+|Color, String|Under bar(_) 표기법|
+|Class, Variable, Method|Camel 표기법|
 
 **(단, 빈도가 높은 로직들은 Method를 만들어 관리한다.)** <br><br>
 
@@ -63,13 +63,14 @@ Format : '유형(Type): #이슈 번호'
 <br><br>
 
 ## 💡 Github
-### Branch 전략
+### 🌿 Branch 전략
 
-1. master : 제품으로 출시될 수 있는 브랜치 <br>
-2. develop : 다음 출시 버전을 개발하는 브랜치 <br>
-3. feature : 기능을 개발하는 브랜치 (네이밍 : feature/{issue num}-{feature name} ex. feature/17-login), 해당 기능 구현시 상의 후 브랜치 제거 <br>
+### 브랜치 카테고리
+- master : 제품으로 출시될 수 있는 브랜치 <br>
+- develop : 다음 출시 버전을 개발하는 브랜치 <br>
+- feature : 기능을 개발하는 브랜치 (네이밍 : feature/{issue num}-{feature name} ex. feature/17-login), 해당 기능 구현시 상의 후 브랜치 제거 <br>
 
-### Git-flow 채택
+<br>
 
 <img src = "https://techblog.woowahan.com/wp-content/uploads/img/2017-10-30/github-flow_repository_structure.png" width="70%" height="50%">
 <br><br><br>
@@ -78,6 +79,10 @@ Format : '유형(Type): #이슈 번호'
 2. Local Repository에서 작업 완료 시, Origin Repository에 Push 한다.
 3. Github에서 Origin Repository에 push한 브랜치를 Upstream Repository로 merge하는 PR(Pull Request)을 생성하고 코드 리뷰를 거친 후 merge 한다.
 4. 단, 코드 작성자는 이미 내용을 알고 있기 때문에, 번거로운 작업을 줄이기 위해 committer가 아닌, 상대방이 리뷰한다.
+
+<br>
+
+### Git-flow 채택
 
 <br><br>
 <p align="center">
