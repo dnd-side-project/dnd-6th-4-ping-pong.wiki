@@ -1,1 +1,1 @@
-Trouble Shooting
+# 개발 과정에서 발생한 문제 해결 과정
