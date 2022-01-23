@@ -30,24 +30,13 @@
  
  
  
-**패키지 구조** : Data, Presentation, DI, Domain, Util
 
-**data**      
-    └ repository      
-        └ local, remote      
-    └ network      
-        └ retrofit      
-    └ model       
+## 패키지 구조
 
-**Presentation**       
-    └ (class name)        
-        └ view        
-        └ viewmodel         
-
-**Util**         
-
-**DI**          
-    └ koin modules         
+<img src = "https://user-images.githubusercontent.com/68258365/150673562-d35fb537-6ef7-4b88-bf87-dc1a88c71123.png" width="30%" height="30%">      
+   
+   ``
+<img src = "https://user-images.githubusercontent.com/68258365/150673603-35480b9e-ee1b-42ed-bd85-4cf23f44f6ab.png" width="30%" height="30%">
 
 ## Git Convention
 
