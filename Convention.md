@@ -15,6 +15,7 @@
 |Background|bg_|
 |Button|btn_|
 |Image|img_|
+|Selector|selector_|
 
 <br>
 
